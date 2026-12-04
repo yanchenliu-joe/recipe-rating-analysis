@@ -1,6 +1,23 @@
 **By Joe Liu**  
 DSC 80 | UC San Diego
 
+
+### Table of Contents
+
+- [Introduction](#introduction)
+- [Data Cleaning and Exploratory Data Analysis](#data-cleaning-and-exploratory-data-analysis)
+- [Assessment of Missingness](#assessment-of-missingness)
+- [Hypothesis Testing](#hypothesis-testing)
+- [Framing a Prediction Problem](#framing-a-prediction-problem)
+- [Baseline Model](#baseline-model)
+- [Final Model](#final-model)
+- [Fairness Analysis](#fairness-analysis)
+- [Overall Conclusion](#overall-conclusion)
+
+
+---
+
+
 ## Introduction
 
 When choosing a recipe, people often consider how much time and effort it requires. But do quick and simple recipes actually receive higher ratings, or do more complicated recipes lead to greater user satisfaction?
